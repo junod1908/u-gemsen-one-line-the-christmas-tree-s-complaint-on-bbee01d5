@@ -1,25 +1,33 @@
-"""Christmas tree complaint entry.
+"""One tired tree, one sentence, Christmas morning.
 
-The program writes one original line, spoken by the tree on
-Christmas morning, to the output file the grader reads.
+Running this file writes the entry line to /output/entry.txt,
+the place the grader looks, and echoes it with its length so a
+local run shows exactly what was submitted.
 """
 
 import os
 
+# The complaint itself: a crooked star held since December 1,
+# hot lights blinked through all night, a cat survived, and a
+# closing threat that lands only if the water bowl stays empty.
 LINE = (
     "I've held the crooked star since December 1, blinked through "
     "hot lights all night, and survived the cat; this Christmas "
     "morning, refill my bowl before I drop needles on purpose."
 )
 
+LIMIT = 200
+
 
 def main() -> None:
-    assert 1 <= len(LINE) <= 200, len(LINE)
+    count = len(LINE)
+    if not 1 <= count <= LIMIT:
+        raise ValueError(f"line is {count} characters, limit is {LIMIT}")
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(LINE + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as out:
+        out.write(LINE + "\n")
     print(LINE)
-    print(f"{len(LINE)} characters")
+    print(f"{count}/{LIMIT} characters")
 
 
 if __name__ == "__main__":

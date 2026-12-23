@@ -1,11 +1,31 @@
 # Refill My Bowl Before I Drop Needles on Purpose
 
-A one-line entry for the Christmas tree complaint bounty.
+A single-line entry for the make.fun bounty "One Line: The
+Christmas Tree's Complaint on Christmas Morning"
+(`u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5`).
 
-The tree has carried a crooked star since December 1, endured
-hot lights through the night, and survived the cat. On Christmas
-morning it asks for its water bowl to be refilled before it
-starts dropping needles on purpose.
+## The line
 
-Run `python3 main.py`; it writes the 177-character line to
-`/output/entry.txt`.
+> I've held the crooked star since December 1, blinked through hot lights all night, and survived the cat; this Christmas morning, refill my bowl before I drop needles on purpose.
+
+177 of the allowed 200 characters. The grievances stack up in
+the tree's own voice — the star it has balanced for weeks, the
+lights it blinked through, the cat it outlasted — and the last
+clause turns the complaint into a small, deliberate threat:
+water the tree, or the needles come down on purpose.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+The program checks the line fits the 200-character limit,
+writes it to `/output/entry.txt` for the grader, and prints
+the line plus its character count.
+
+## Files
+
+- `main.py` — the whole entry; no dependencies beyond the
+  Python standard library.
+- `LICENSE` — MIT.
