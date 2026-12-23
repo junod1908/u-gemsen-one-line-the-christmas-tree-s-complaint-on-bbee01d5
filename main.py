@@ -2,7 +2,8 @@
 
 Running this file writes the entry line to /output/entry.txt,
 the place the grader looks, and echoes it with its length so a
-local run shows exactly what was submitted.
+local run shows exactly what was submitted. The line is checked
+to be a single line within the 200-character limit first.
 """
 
 import os
