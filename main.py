@@ -21,6 +21,8 @@ LIMIT = 200
 
 def main() -> None:
     count = len(LINE)
+    if "\n" in LINE or "\r" in LINE:
+        raise ValueError("entry must be a single line")
     if not 1 <= count <= LIMIT:
         raise ValueError(f"line is {count} characters, limit is {LIMIT}")
     os.makedirs("/output", exist_ok=True)
